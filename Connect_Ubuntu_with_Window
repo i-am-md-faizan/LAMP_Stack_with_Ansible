@@ -1,0 +1,7 @@
+scp -i C:\Users\USER\Downloads\Instances.pem C:\Users\USER\Downloads\Instances.pem ubuntu@3.80.126.34:/home/ubuntu/
+# Then Permit 
+ls -l /home/ubuntu/Instances.pem
+chmod 400 /home/ubuntu/Instances.pem
+# then make a file 
+[web]
+3.80.126.34 ansible_user=ubuntu ansible_ssh_private_key_file=/home/ubuntu/Instances.pem
